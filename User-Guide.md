@@ -10,6 +10,17 @@
 
 # New Messages
 ## How to create a new message draft
+1. Open the CC Channel Tab
+2. Click the New message button
+3. Provide a message title (required to send a message). You can optionally add an image, message summary, message author, and button.
+4. Select the message targeting type. You can send your message
+a. To the General channel of specific teams
+b. Send as a 1:1 chat message to members of specific teams
+c. Send as a 1:1 chat message to all members of your organisation
+d. Send as a 1:1 chat message to a specific M365 group, Distribution group or Security Group
+5. Click the Save as draft button
+
+## How to add rich text and links to a message
 
 ## How to publish a draft message
 1. Open the CC Channel Tab
@@ -19,36 +30,50 @@
 
 ## How to duplicate a draft message
 1. Open the CC Channel Tab
-2. Click the menu icon (three dots) next to the draft message you want to
+2. Click the menu icon (three dots) next to the draft message you want to duplicate
+3. Click Duplicate
 
 ![General (Company communicator) _ Microsoft Teams and 2 more pages - Work - Microsoft_ Edge 2021-05-30 20-18-25.gif](/.attachments/General%20(Company%20communicator)%20_%20Microsoft%20Teams%20and%202%20more%20pages%20-%20Work%20-%20Microsoft_%20Edge%202021-05-30%2020-18-25-7762419a-0c2a-4d95-8f6c-d0e4531d0ce0.gif)
 
 ## How to edit an existing draft message
 1. Open the CC Channel Tab
-2. Click the menu icon (three dots) next to the draft message you want to
+2. Click the menu icon (three dots) next to the draft message you want to edit
+3. Click Edit
+4. Update your message
+5. Click the Next button and revise your message targeting if required
+6. Click the Save as draft button
 
 ## How to delete a draft message
 1. Open the CC Channel Tab
-2. Click the menu icon (three dots) next to the draft message you want to
+2. Click the menu icon (three dots) next to the draft message you want to delete
+3. Click Delete
 
 # Sent Messages
 
 ## How to review the view the status of a sent message
 1. Open the CC Channel Tab
-2. Click the menu icon (three dots) next to the sent message you want to
+2. Click the menu icon (three dots) next to the sent message you want to view the status of
+3. Click View Status
 
 ## How to export message report detailed results
 1. Open the CC Channel Tab
-2. Click the menu icon (three dots) next to the sent message you want to
+2. Click the menu icon (three dots) next to the sent message you want to export a message report from
+3. Click View Status
+4. Click the Export detailed results button
 
 ## How to edit a sent message
 1. Open the CC Channel Tab
-2. Click the menu icon (three dots) next to the sent message you want to
+2. Click the menu icon (three dots) next to the sent message you want to edit
+3. Click Edit
+4. Update your message
+5. Click the Save button to update your message to all recipients
 
 ## How to delete a sent message
 1. Open the CC Channel Tab
-2. Click the menu icon (three dots) next to the sent message you want to
+2. Click the menu icon (three dots) next to the sent message you want to delete
+3. Click Delete
 
 ## How to duplicate a sent message
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the sent message you want to duplicate
+3. Click Duplicate. There will now be a duplicate of your sent message saved as a draft, ready for you to send.
