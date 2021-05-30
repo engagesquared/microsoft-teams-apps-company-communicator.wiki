@@ -5,8 +5,16 @@
 
 # Personal App
 ## Check Recent Activity
+1. Click the Company Communicator app on the Teams Rail (the bar on the left-hand side of the screen when using Teams Desktop)
+2. Click the Activity tab
+
+You can now see recently sent messages to you.
 
 ## Review Historical Messages
+1. Click the Company Communicator app on the Teams Rail (the bar on the left-hand side of the screen when using Teams Desktop)
+2. Click the History tab
+
+You can use this tab to review all previously sent messages from the Company Communicator app, even if you didn't have the app installed.
 
 # New Messages
 ## How to create a new message draft
