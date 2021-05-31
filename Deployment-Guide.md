@@ -1,12 +1,12 @@
 - [Deployment Guide](#outlook-web-service-ows)
     - [Prerequisites](#prerequisites)
-    - [Steps](#Deployment-Steps)
-        - [Register AD Application](#step-one-register-azure-ad-application)
-        - [Deploy to Azure subscription](#2-deploy-to-your-azure-subscription)
-        - [Set-up Authentication](#3-set-up-authentication)
-        - [Add Permissions to your app](#4-add-permissions-to-your-app)
-        - [Create the Teams app packages](#5-create-the-teams-app-packages)
-        - [Install the apps in Microsoft Teams](#6-install-the-apps-in-microsoft-teams)
+    - [Steps](#Deployment-Steps)`
+        - [Register AD Application](#step-one---register-azure-ad-application)
+        - [Deploy to Azure subscription](#step-two---deploy-to-your-azure-subscription)
+        - [Set-up Authentication](#step-three---set-up-authentication)
+        - [Add Permissions to your app](#step-four---add-permissions-to-your-app)
+        - [Create the Teams app packages](#step-five---create-the-teams-app-packages)
+        - [Install the apps in Microsoft Teams](#step-six---install-the-apps-in-microsoft-teams)
     - [Troubleshooting](#troubleshooting)
 - - -
 
@@ -71,7 +71,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 
     ![Azure AD app overview page](images/multitenant_app_overview_2.png)
 
-## 2. Deploy to your Azure subscription
+## Step Two - Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
    [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
@@ -133,7 +133,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 
 > **IMPORTANT:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](Custom-domain-option) before continuing any further.
 
-## 3. Set-up Authentication
+## Step Three - Set-up Authentication
 
 1. Note that you have the `%authorBotId%`, `%userBotId%` and `%appDomain%` values from the previous step (Step 2).
 
@@ -193,7 +193,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 
     2. Click **Save** to commit your changes.
 
-## 4. Add Permissions to your app
+## Step Four - Add Permissions to your app
 
 Continuing from the Azure AD app registration page where we ended Step 3.
 
@@ -216,8 +216,9 @@ Continuing from the Azure AD app registration page where we ended Step 3.
 
     * Click on **Add Permissions** to commit your changes.
 
-    ![Azure AD API permissions](images/multitenant_app_permissions_1.png)
-    ![Azure AD API permissions](images/multitenant_app_permissions_2.png)
+![multitenant_app_permissions_1.png](/.attachments/multitenant_app_permissions_1-5a6edd35-abba-4ce8-b337-789e56809bcb.png)
+
+![multitenant_app_permissions_2.png](/.attachments/multitenant_app_permissions_2-85d4b409-b253-4661-8176-49aeab5943bd.png)
 
     > Please refer to [Solution overview](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Solution-overview#microsoft-graph-api) for more details about the above permissions.
 
@@ -227,7 +228,7 @@ Continuing from the Azure AD app registration page where we ended Step 3.
    - Prepare link - https://login.microsoftonline.com/common/adminconsent?client_id=%appId%. Replace the `%appId%` with the `Application (client) ID` of Microsoft Teams author bot app (from above).
    - Global Administrator can grant consent using the link above.
 
-## 5. Create the Teams app packages
+## Step Five - Create the Teams app packages
 
 Company communicator app comes with 2 applications – Author, User. The Author application is intended for employees who create and send messages in the organization, and the User application is intended for employees who receive the messages.
 
@@ -256,13 +257,13 @@ Create two Teams app packages: one to be installed to an Authors team and other 
 1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     * Name this package `company-communicator-authors.zip`, so you know that this is the app for the author teams.
     * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
-    ![image10](images/file-explorer.png)
+    ![file-explorer.png](/.attachments/file-explorer-fb16b622-73f0-4b16-b3bf-0ebaddc2c36e.png)
 
 1. Delete the `manifest.json` file.
 
 Repeat the steps above but with the file `Manifest\manifest_users.json` and use `%userBotId%` for `<<botId>>` placeholder. Note: you will not need to change anything for the configurationUrl or webApplicationInfo section because the recipients app does not have the configurable tab. Name the resulting package `company-communicator-users.zip`, so you know that this is the app for the recipients.
 
-## 6. Install the apps in Microsoft Teams
+## Step Six - Install the apps in Microsoft Teams
 
 1. Install the authors app (the `company-communicator-authors.zip` package) to your team of message authors.
     * Note that even if non-authors install the app, the UPN list in the app configuration will prevent them from accessing the message authoring experience. Only the users in the sender UPN list will be able to compose and send messages. 
