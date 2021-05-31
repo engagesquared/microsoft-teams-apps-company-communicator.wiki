@@ -1,7 +1,7 @@
 - [Deployment Guide](#outlook-web-service-ows)
     - [Prerequisites](#prerequisites)
     - [Steps](#Deployment-Steps)
-        - [Register AD Application](#1-register-azure-ad-application)
+        - [Register AD Application](#step-one-register-azure-ad-application)
         - [Deploy to Azure subscription](#2-deploy-to-your-azure-subscription)
         - [Set-up Authentication](#3-set-up-authentication)
         - [Add Permissions to your app](#4-add-permissions-to-your-app)
@@ -29,7 +29,7 @@ To begin, you will need:
 
 # Deployment Steps
 
-## 1. Register Azure AD application
+## Step One - Register Azure AD application
 
 Register two Azure AD application in your tenant's directory: one for author bot, and another for user bot.
 
