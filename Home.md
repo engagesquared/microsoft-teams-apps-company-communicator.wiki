@@ -1,4 +1,4 @@
-|[Deployment Guide](/Deployment-Guide)|[User Guide](/User-Guide)|[Configuration](/Configuration)|[Architecture](/Architecture-Diagram)|[Cost estimates](/Cost-Estimates)| | [Uninstallation](/Uninstallation-Steps)
+|[Deployment Guide](/Deployment-Guide)|[User Guide](/User-Guide)|[Configuration](/Configuration)|[Architecture](/Architecture-Diagram)|[Cost estimates](/Cost-Estimates)| [Smoke Test](/Smoke-Test) | [Uninstallation](/Uninstallation-Steps)
 |-|-|-|-|-|-|-| 
 
 # Company Communicator
