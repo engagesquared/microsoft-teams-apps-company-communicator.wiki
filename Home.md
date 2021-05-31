@@ -1,4 +1,5 @@
-|[Deployment Guide](/Deployment-Guide)|[User Guide](/User-Guide)|[Configuration](/Configuration)|[Architecture](/Architecture-Diagram)|[Cost estimates](/Cost-Estimates)| [Smoke Test](/Smoke-Test) | [Uninstallation](/Uninstallation-Steps) 
+|[Deployment Guide](/Deployment-Guide)|[User Guide](/User-Guide)|[Configuration](/Configuration)|[Architecture](/Architecture-Diagram)|[Cost estimates](/Cost-Estimates)| [Smoke Test](/Smoke-Test) | [Uninstallation](/Uninstallation-Steps)
+|-|-|-|-|-|-|-| 
 
 # Company Communicator
 
@@ -6,22 +7,4 @@ Company Communicator is a custom Teams app that enables corporate teams to creat
 
 The app provides an easy interface for designated users to create, preview, collaborate and send messages.
 
-It provides a foundation to build custom targeted communication capabilities such as custom telemetry on how many users acknowledged or interacted with a message.
-
 ![CompanyCommunicatorCompose.png](/.attachments/CompanyCommunicatorCompose-9fa900b4-cd52-4ef0-ac0a-b6661f1313d2.png)
-
-* [Solution overview](Solution-overview)
-    * [Data stores](Data-stores)
-    * [Cost estimate](Cost-estimate)
-    * [Known limitations](Known-limitations)
-    * [Localization](Localization)
-* Deploying the app
-    * [Deployment guide](Deployment-guide)
-    * [Deployment guide powershell](Deployment-guide-powershell)
-    * [Troubleshooting](Troubleshooting)
-* Migrating to newer version
-  * [v4](v4-migration-guide)
-  * [v3](v3-migration-guide)
-  * [v2](v2-migration-guide)
-* [Extending Company Communicator](Taking-it-further)
-* [Release Notes](Release-notes)
