@@ -46,6 +46,8 @@ You can add styling and links to your message using [Markdown Syntax](https://ww
 3. Click Send
 4. Click the Send button to send your message
 
+![Publish.gif](/.attachments/Publish-eedada96-8273-47f0-965e-51d61760d80e.gif)
+
 ## How to duplicate a draft message
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the draft message you want to duplicate
