@@ -16,6 +16,8 @@ You can now see recently sent messages to you.
 
 You can use this tab to review all previously sent messages from the Company Communicator app, even if you didn't have the app installed.
 
+![HIstory.gif](/.attachments/HIstory-721f607c-0696-4077-bf84-239168aeb1cd.gif)
+
 # New Messages
 ## How to create a new message draft
 1. Open the CC Channel Tab
@@ -55,6 +57,8 @@ d. Send as a 1:1 chat message to a specific M365 group, Distribution group or Se
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the draft message you want to delete
 3. Click Delete
+
+![Delete Draft.gif](/.attachments/Delete%20Draft-315d9c81-108c-4477-9286-68da55f1dfa0.gif)
 
 # Sent Messages
 
