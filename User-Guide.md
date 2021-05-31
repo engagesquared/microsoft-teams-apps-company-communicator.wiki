@@ -10,6 +10,8 @@
 
 You can now see recently sent messages to you.
 
+![Activity.gif](/.attachments/Activity-e4271fb9-3d0d-47ad-a67e-7fad75116add.gif)
+
 ## Review Historical Messages
 1. Click the Company Communicator app on the Teams Rail (the bar on the left-hand side of the screen when using Teams Desktop)
 2. Click the History tab
@@ -30,7 +32,13 @@ c. Send as a 1:1 chat message to all members of your organisation
 d. Send as a 1:1 chat message to a specific M365 group, Distribution group or Security Group
 5. Click the Save as draft button
 
+![New message.gif](/.attachments/New%20message-97b706b2-8dfe-4f35-ab6d-8956de402562.gif)
+
 ## How to add rich text and links to a message
+
+You can add styling and links to your message using [Markdown Syntax](https://www.markdownguide.org/basic-syntax/) in the _Summary_ field.
+
+![Rich Text.gif](/.attachments/Rich%20Text-b4388dbf-30bb-4596-9df7-41de72ca21de.gif)
 
 ## How to publish a draft message
 1. Open the CC Channel Tab
