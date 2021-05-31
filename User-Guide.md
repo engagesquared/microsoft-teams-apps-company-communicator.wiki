@@ -1,9 +1,20 @@
 # Installation
-## Channel Tab
+## Authors app
+To install the Authors app use `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](/Deployment-Guide).
+1. Go to Apps page by clicking on `Apps` icon in the left navigation bar.
+2. Click on `Upload custom app` label.
+3. Select `Upload for me or my teams` option.
+4. Select `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](/Deployment-Guide).
+5. Click on `Add to a team` button and select target team.
 
-## Personal App
+![QfclOkxVVi.gif](/.attachments/QfclOkxVVi-b51a36cd-9c49-43a2-93fb-16a5e51178ac.gif)
 
-# Personal App
+## User app
+1. Go to Apps page by clicking on `Apps` icon in the left navigation bar.
+2. Search for Company Communicator in app store.
+3. Add Company Communicator app.
+
+# User app
 ## Check Recent Activity
 1. Click the Company Communicator app on the Teams Rail (the bar on the left-hand side of the screen when using Teams Desktop)
 2. Click the Activity tab
