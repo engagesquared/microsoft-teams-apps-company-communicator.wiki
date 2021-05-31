@@ -63,6 +63,8 @@ You can add styling and links to your message using [Markdown Syntax](https://ww
 5. Click the Next button and revise your message targeting if required
 6. Click the Save as draft button
 
+![Edit Draft.gif](/.attachments/Edit%20Draft-6f898980-f31c-416a-85a5-0163c38a7e3a.gif)
+
 ## How to delete a draft message
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the draft message you want to delete
