@@ -40,17 +40,17 @@ Register two Azure AD application in your tenant's directory: one for author bot
     - **Supported account types**: Select "Accounts in any organizational directory" (*refer image below*).
     - Leave the "Redirect URI" field blank for now.
 
-    ![Azure AD app registration page](images/multitenant_app_creation.png)
+![multitenant_app_creation.png](/.attachments/multitenant_app_creation-76f7ba80-7bba-447f-b567-ef717ba10836.png)
 
 1. Click **Register** to complete the registration.
 
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-    ![Azure AD app overview page](images/multitenant_app_overview_1.png)
+![multitenant_app_overview_1.png](/.attachments/multitenant_app_overview_1-7a5cb4c2-38fd-4f9f-ac2d-4e0dce32eb4d.png)
 
 1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and choose when the secret will expire. Click "Add".
 
-    ![Azure AD app secret](images/multitenant_app_secret.png)
+    ![multitenant_app_secret.png](/.attachments/multitenant_app_secret-a3e8438a-8f49-42eb-a00a-7c655615e646.png)
 
 1. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -69,7 +69,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 
     We recommend that you copy the values, we will need them later.
 
-    ![Azure AD app overview page](images/multitenant_app_overview_2.png)
+    ![multitenant_app_overview_2.png](/.attachments/multitenant_app_overview_2-c046f553-757a-4558-b874-3c2f848ac507.png)
 
 ## Step Two - Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
@@ -278,8 +278,3 @@ Repeat the steps above but with the file `Manifest\manifest_users.json` and use 
 > If `proactiveAppInstallation` is enabled, you may skip this step. The service will install the app for all the recipients when authors send a message.
 
 > **NOTE:** If you are deploying a version of Company Communicator prior to version 4, do NOT use app permission policies to restrict the authors app to the members of the authors team. Microsoft Teams does not support applying different policies to the same bot via two different app packages. 
-
----
-
-# Troubleshooting
-Please check the [Troubleshooting](Troubleshooting) guide.
