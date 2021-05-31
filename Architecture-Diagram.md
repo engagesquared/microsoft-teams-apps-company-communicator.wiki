@@ -1,0 +1,1 @@
+![architecture_overview_v2.png](/.attachments/architecture_overview_v2-9bcca706-ffcb-4ae8-98fb-52ba5348c311.png)
