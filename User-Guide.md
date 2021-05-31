@@ -63,11 +63,15 @@ d. Send as a 1:1 chat message to a specific M365 group, Distribution group or Se
 2. Click the menu icon (three dots) next to the sent message you want to view the status of
 3. Click View Status
 
+![View Status.gif](/.attachments/View%20Status-2fc0f6d0-3ce4-4ba0-abd7-0d3189cc25dd.gif)
+
 ## How to export message report detailed results
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the sent message you want to export a message report from
 3. Click View Status
 4. Click the Export detailed results button
+
+![Download results.gif](/.attachments/Download%20results-a6d43dc9-8804-484e-ba82-fac081fca676.gif)
 
 ## How to edit a sent message
 1. Open the CC Channel Tab
@@ -76,12 +80,18 @@ d. Send as a 1:1 chat message to a specific M365 group, Distribution group or Se
 4. Update your message
 5. Click the Save button to update your message to all recipients
 
+![Edit Sent Message.gif](/.attachments/Edit%20Sent%20Message-3db50a6d-d7a1-4aad-a1d3-eab284f65efb.gif)
+
 ## How to delete a sent message
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the sent message you want to delete
 3. Click Delete
 
+![Delete Sent Message.gif](/.attachments/Delete%20Sent%20Message-d9590638-70ea-4c6c-8f1c-c9b2b4e72ff8.gif)
+
 ## How to duplicate a sent message
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the sent message you want to duplicate
 3. Click Duplicate. There will now be a duplicate of your sent message saved as a draft, ready for you to send.
+
+![Duplicate Sent Message.gif](/.attachments/Duplicate%20Sent%20Message-623ac641-f6c7-4f9c-b1c6-ec6d4d0529a6.gif)
