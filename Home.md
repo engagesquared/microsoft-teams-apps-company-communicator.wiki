@@ -1,4 +1,4 @@
-|[Deployment Guide](/Deployment-Guide)|[User Guide](/User-Guide)|[Configuration](/Configuration)|[Architecture](/Architecture-Diagram)|[Cost estimates](/Cost-Estimates)| [Smoke Test](/Smoke-Test) | [Uninstallation Guide](/Uninstallation-Guide) | [Known Limitations](/Known-Limitations) | [Troubleshooting](/Troubleshooting)
+|[Deployment Guide](./Deployment-Guide)|[User Guide](./User-Guide)|[Configuration](./Configuration)|[Architecture](./Architecture-Diagram)|[Cost estimates](./Cost-Estimates)| [Smoke Test](./Smoke-Test) | [Uninstallation Guide](./Uninstallation-Guide) | [Known Limitations](./Known-Limitations) | [Troubleshooting](./Troubleshooting)
 |-|-|-|-|-|-|-|-|-|
 
 # Company Communicator
