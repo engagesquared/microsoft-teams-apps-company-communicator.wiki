@@ -7,4 +7,4 @@ Company Communicator is a custom Teams app that enables corporate teams to creat
 
 The app provides an easy interface for designated users to create, preview, collaborate and send messages.
 
-![CompanyCommunicatorCompose.png](/.attachments/CompanyCommunicatorCompose-9fa900b4-cd52-4ef0-ac0a-b6661f1313d2.png)
+![CompanyCommunicatorCompose.png](./.attachments/CompanyCommunicatorCompose-9fa900b4-cd52-4ef0-ac0a-b6661f1313d2.png)
