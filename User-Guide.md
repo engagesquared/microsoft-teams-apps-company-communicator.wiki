@@ -1,10 +1,10 @@
 # Installation
 ## Authors app
-To install the Authors app use `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](/Deployment-Guide).
+To install the Authors app use `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](./Deployment-Guide).
 1. Go to Apps page by clicking on `Apps` icon in the left navigation bar.
 2. Click on `Upload custom app` label.
 3. Select `Upload for me or my teams` option.
-4. Select `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](/Deployment-Guide).
+4. Select `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](./Deployment-Guide).
 5. Click on `Add to a team` button and select target team.
 
 ![QfclOkxVVi.gif](./.attachments/QfclOkxVVi-b51a36cd-9c49-43a2-93fb-16a5e51178ac.gif)
