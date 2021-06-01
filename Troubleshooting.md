@@ -71,7 +71,7 @@ Either register a new Microsoft Azure AD application or delete the bot registrat
 ## 4. Proactive app installation is not working
 If proactive app installation for a user is not working as expected, make sure you have performed the following:
 
-1. Grant Admin consent to the application for all the graph permissions mentioned [here](https://github.com/engagesquared/microsoft-teams-apps-company-communicator/wiki/Deployment-guide#4-add-permissions-to-your-app).
+1. Grant Admin consent to the application for all the graph permissions mentioned [here](https://github.com/engagesquared/microsoft-teams-apps-company-communicator/wiki/Deployment-guide#step-four---add-permissions-to-your-app).
 2. "ProactivelyInstallUserApp" configuration is enabled (set to "true") for the web app and the prep-function.
 3. "UserAppExternalId" configuration matches with the User app Id (in the Teams App manifest) for the web app.
 4. [Upload](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams) the User app to your tenant's app catalog so that it is available for everyone in your tenant to install.
@@ -87,6 +87,3 @@ Go to the tenant where app is installed and open **Enterprise Applicationss** pa
 
 ## 7. When upgrading Company Commmunicator from a version prior to v4, please ensure that the **users** app is installed in the teams to send messages to the team or its members.
 Install the **User** app (the `company-communicator-users.zip` package) to the teams that will be the target audience.
-
-# Didn't find your problem here?
-Please report the issue [here](https://github.com/engagesquared/microsoft-teams-apps-company-communicator/issues/new)
