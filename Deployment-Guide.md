@@ -21,7 +21,7 @@ To begin, you will need:
     * Service Bus
     * Application Insights
 * A team with the users who will be sending messages with this app. (You can add or remove team members later!)
-* A copy of the Company Communicator app GitHub repo (https://github.com/OfficeDev/microsoft-teams-company-communicator-app)
+* A copy of the Company Communicator app GitHub repo (https://github.com/engagesquared/microsoft-teams-apps-company-communicator)
 
 > **NOTE:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](Custom-domain-option) first.
 
@@ -74,7 +74,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 ## Step Two - Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
+   [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fengagesquared%2Fmicrosoft-teams-apps-company-communicator%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
@@ -124,7 +124,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 
 1. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It may take **up to an hour** for the deployment to finish.
 
-    > If the deployment fails, see [this section](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Troubleshooting#1-code-deployment-failure) of the Troubleshooting guide.
+    > If the deployment fails, see [this section](https://github.com/engagesquared/microsoft-teams-apps-company-communicator/wiki/Troubleshooting#1-code-deployment-failure) of the Troubleshooting guide.
 
 1. Once the deployment is successfully completed, go to the deployment's "Outputs" tab, and note down the follwing values. We will need them later.
     * **authorBotId:** This is the Microsoft Application ID for the Company Communicator app. For the following steps, it will be referred to as `%authorBotId%`.
@@ -137,7 +137,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 
 1. Note that you have the `%authorBotId%`, `%userBotId%` and `%appDomain%` values from the previous step (Step 2).
 
-    > If do not have these values, refer [this section](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Troubleshooting#2-forgetting-the-botId-or-appDomain) of the Troubleshooting guide for steps to get these values.
+    > If do not have these values, refer [this section](https://github.com/engagesquared/microsoft-teams-apps-company-communicator/wiki/Troubleshooting#2-forgetting-the-botId-or-appDomain) of the Troubleshooting guide for steps to get these values.
 
 1. Go to **App Registrations** page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) and open the author app you created (in Step 1) from the application list.
 
@@ -219,8 +219,6 @@ Continuing from the Azure AD app registration page where we ended Step 3.
 ![multitenant_app_permissions_1.png](/.attachments/multitenant_app_permissions_1-5a6edd35-abba-4ce8-b337-789e56809bcb.png)
 
 ![multitenant_app_permissions_2.png](/.attachments/multitenant_app_permissions_2-85d4b409-b253-4661-8176-49aeab5943bd.png)
-
-    > Please refer to [Solution overview](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Solution-overview#microsoft-graph-api) for more details about the above permissions.
 
 4. If you are logged in as the Global Administrator, click on the “Grant admin consent for %tenant-name%” button to grant admin consent, else inform your Admin to do the same through the portal.
    <br/>
