@@ -7,7 +7,6 @@
         - [Add Permissions to your app](#step-four---add-permissions-to-your-app)
         - [Create the Teams app packages](#step-five---create-the-teams-app-packages)
         - [Install the apps in Microsoft Teams](#step-six---install-the-apps-in-microsoft-teams)
-    - [Troubleshooting](#troubleshooting)
 - - -
 
 # Prerequisites
@@ -22,8 +21,6 @@ To begin, you will need:
     * Application Insights
 * A team with the users who will be sending messages with this app. (You can add or remove team members later!)
 * A copy of the Company Communicator app GitHub repo (https://github.com/engagesquared/microsoft-teams-apps-company-communicator)
-
-> **NOTE:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](Custom-domain-option) first.
 
 - - -
 
@@ -130,8 +127,6 @@ Register two Azure AD application in your tenant's directory: one for author bot
     * **authorBotId:** This is the Microsoft Application ID for the Company Communicator app. For the following steps, it will be referred to as `%authorBotId%`.
     * **userBotId:** This is the Microsoft Application ID for the Company Communicator app. For the following steps, it will be referred to as `%userBotId%`.
     * **appDomain:** This is the base domain for the Company Communicator app. For the following steps, it will be referred to as `%appDomain%`.
-
-> **IMPORTANT:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](Custom-domain-option) before continuing any further.
 
 ## Step Three - Set-up Authentication
 
