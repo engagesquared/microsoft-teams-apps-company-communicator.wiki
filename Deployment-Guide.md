@@ -7,7 +7,6 @@
         - [Add Permissions to your app](#step-four---add-permissions-to-your-app)
         - [Create the Teams app packages](#step-five---create-the-teams-app-packages)
         - [Install the apps in Microsoft Teams](#step-six---install-the-apps-in-microsoft-teams)
-    - [Troubleshooting](#troubleshooting)
 - - -
 
 # Prerequisites
