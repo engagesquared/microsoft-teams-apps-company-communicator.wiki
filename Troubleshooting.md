@@ -35,7 +35,7 @@ There are certain issues that can arise that are common to many of the app templ
 The resource type `Microsoft.Web/sites/sourcecontrols` failed to deploy. The transitive dependency set of the front-end web app pulls in over 1,000 NPM packages, and sometimes there is an error fetching all of the packages.
 
 #### Fix
-![image.png](/.attachments/image-ff925a30-7ec4-40ed-8795-b91794839220.png)
+![image.png](./.attachments/image-ff925a30-7ec4-40ed-8795-b91794839220.png)
 1. Go to the "Deployment center" section of the app service that failed to deploy.
 2. Click on "Sync" to restart the deployment.
 
@@ -78,12 +78,12 @@ If proactive app installation for a user is not working as expected, make sure y
 
 ## 5. ARM template deployment timeout/error message
 If you encounter the following error message while deploying with the PowerShell script. This is expected and the script will recover from this failure automatically.
-![image.png](/.attachments/image-6a55a9f2-cde4-4e5c-b2eb-83dca2a85666.png)
+![image.png](./.attachments/image-6a55a9f2-cde4-4e5c-b2eb-83dca2a85666.png)
 
 ## 6. Unable to sign-in after upgrading the Company Communicator from a version prior to v4.
 Go to the tenant where app is installed and open **Enterprise Applicationss** page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/EnterpriseApps) and search for the app you created in Company Communicator v3.
 1. Under **Manage**, click on **Properties** and then **Delete**.
-![image.png](/.attachments/image-68ea67f5-4077-4ac8-8628-e047a4df504f.png)
+![image.png](./.attachments/image-68ea67f5-4077-4ac8-8628-e047a4df504f.png)
 
 ## 7. When upgrading Company Commmunicator from a version prior to v4, please ensure that the **users** app is installed in the teams to send messages to the team or its members.
 Install the **User** app (the `company-communicator-users.zip` package) to the teams that will be the target audience.

@@ -2,7 +2,7 @@
 
 You can find CompanyCommunicator app service in Azure Portal in CompanyCommunicator resource group. There is only one resource of "App Service" type.
 
-![image.png](/.attachments/image-f475b648-10c7-4212-8602-9b736447bde7.png)
+![image.png](./.attachments/image-f475b648-10c7-4212-8602-9b736447bde7.png)
 
 Application Settings
 
@@ -35,7 +35,7 @@ Application Settings
 
 You can find CompanyCommunicator Data function app service in Azure Portal in CompanyCommunicator resource group.
 
-![image.png](/.attachments/image-b9e2d180-eb58-4246-b249-39d94c6566a8.png)
+![image.png](./.attachments/image-b9e2d180-eb58-4246-b249-39d94c6566a8.png)
 
 Application Settings
 
@@ -59,7 +59,7 @@ Application Settings
 
 You can find CompanyCommunicator Prepare Data function app service in Azure Portal in CompanyCommunicator resource group.
 
-![image.png](/.attachments/image-ac477bea-06c5-410f-a988-79e18c0c2946.png)
+![image.png](./.attachments/image-ac477bea-06c5-410f-a988-79e18c0c2946.png)
 
 Application Settings
 
@@ -82,7 +82,7 @@ Application Settings
 
 You can find CompanyCommunicator Send Data function app service in Azure Portal in CompanyCommunicator resource group.
 
-![image.png](/.attachments/image-734d49e3-2463-456e-8c8e-53e0712aaefe.png)
+![image.png](./.attachments/image-734d49e3-2463-456e-8c8e-53e0712aaefe.png)
 
 Application Settings
 
