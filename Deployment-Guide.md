@@ -22,8 +22,6 @@ To begin, you will need:
 * A team with the users who will be sending messages with this app. (You can add or remove team members later!)
 * A copy of the Company Communicator app GitHub repo (https://github.com/engagesquared/microsoft-teams-apps-company-communicator)
 
-> **NOTE:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](Custom-domain-option) first.
-
 - - -
 
 # Deployment Steps
