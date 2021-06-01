@@ -40,17 +40,17 @@ Register two Azure AD application in your tenant's directory: one for author bot
     - **Supported account types**: Select "Accounts in any organizational directory" (*refer image below*).
     - Leave the "Redirect URI" field blank for now.
 
-![multitenant_app_creation.png](/.attachments/multitenant_app_creation-76f7ba80-7bba-447f-b567-ef717ba10836.png)
+![multitenant_app_creation.png](./.attachments/multitenant_app_creation-76f7ba80-7bba-447f-b567-ef717ba10836.png)
 
 1. Click **Register** to complete the registration.
 
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-![multitenant_app_overview_1.png](/.attachments/multitenant_app_overview_1-7a5cb4c2-38fd-4f9f-ac2d-4e0dce32eb4d.png)
+![multitenant_app_overview_1.png](./.attachments/multitenant_app_overview_1-7a5cb4c2-38fd-4f9f-ac2d-4e0dce32eb4d.png)
 
 1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and choose when the secret will expire. Click "Add".
 
-    ![multitenant_app_secret.png](/.attachments/multitenant_app_secret-a3e8438a-8f49-42eb-a00a-7c655615e646.png)
+    ![multitenant_app_secret.png](./.attachments/multitenant_app_secret-a3e8438a-8f49-42eb-a00a-7c655615e646.png)
 
 1. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -69,7 +69,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 
     We recommend that you copy the values, we will need them later.
 
-    ![multitenant_app_overview_2.png](/.attachments/multitenant_app_overview_2-c046f553-757a-4558-b874-3c2f848ac507.png)
+    ![multitenant_app_overview_2.png](./.attachments/multitenant_app_overview_2-c046f553-757a-4558-b874-3c2f848ac507.png)
 
 ## Step Two - Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
@@ -216,9 +216,9 @@ Continuing from the Azure AD app registration page where we ended Step 3.
 
     * Click on **Add Permissions** to commit your changes.
 
-![multitenant_app_permissions_1.png](/.attachments/multitenant_app_permissions_1-5a6edd35-abba-4ce8-b337-789e56809bcb.png)
+![multitenant_app_permissions_1.png](./.attachments/multitenant_app_permissions_1-5a6edd35-abba-4ce8-b337-789e56809bcb.png)
 
-![multitenant_app_permissions_2.png](/.attachments/multitenant_app_permissions_2-85d4b409-b253-4661-8176-49aeab5943bd.png)
+![multitenant_app_permissions_2.png](./.attachments/multitenant_app_permissions_2-85d4b409-b253-4661-8176-49aeab5943bd.png)
 
 4. If you are logged in as the Global Administrator, click on the “Grant admin consent for %tenant-name%” button to grant admin consent, else inform your Admin to do the same through the portal.
    <br/>
@@ -255,7 +255,7 @@ Create two Teams app packages: one to be installed to an Authors team and other 
 1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     * Name this package `company-communicator-authors.zip`, so you know that this is the app for the author teams.
     * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
-    ![file-explorer.png](/.attachments/file-explorer-fb16b622-73f0-4b16-b3bf-0ebaddc2c36e.png)
+    ![file-explorer.png](./.attachments/file-explorer-fb16b622-73f0-4b16-b3bf-0ebaddc2c36e.png)
 
 1. Delete the `manifest.json` file.
 
