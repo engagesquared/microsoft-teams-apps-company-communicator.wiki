@@ -5,8 +5,9 @@
         - [Deploy to Azure subscription](#step-two---deploy-to-your-azure-subscription)
         - [Set-up Authentication](#step-three---set-up-authentication)
         - [Add Permissions to your app](#step-four---add-permissions-to-your-app)
-        - [Create the Teams app packages](#step-five---create-the-teams-app-packages)
-        - [Install the apps in Microsoft Teams](#step-six---install-the-apps-in-microsoft-teams)
+        - [Provision Public CDN](#step-five---provision-public-cdn)
+        - [Create the Teams app packages](#step-six---create-the-teams-app-packages)
+        - [Install the apps in Microsoft Teams](#step-seven---install-the-apps-in-microsoft-teams)
 - - -
 
 # Prerequisites
