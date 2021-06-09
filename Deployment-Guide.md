@@ -267,6 +267,8 @@ Create two Teams app packages: one to be installed to an Authors team and other 
 
 1. Change the `<<botId>>` placeholder in the id setting of the webApplicationInfo section to be the `%authorBotId%` value. Change the `<<appDomain>>` placeholder in the resource setting of the webApplicationInfo section to be the `%appDomain%` value e.g. "`api://appName.azurefd.net`".
 
+1. Change the `isNotificationOnly` property to `false` if you decided to use replies functionality (for `Manifest\manifest_users.json`).
+
 1. Copy the `manifest_authors.json` file to a file named `manifest.json`.
 
 1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
