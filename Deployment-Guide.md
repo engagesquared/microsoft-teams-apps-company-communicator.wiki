@@ -205,7 +205,7 @@ Continuing from the Azure AD app registration page where we ended Step 3.
         1. **Group.Read.All**
         2. **AppCatalog.Read.All**
         3. **Sites.Read.All**
-        4. **ReadWrite.All**
+        4. **Files.ReadWrite.All**
 
     * then select **Application permissions** and check the following permissions,
         1. **Group.Read.All**
