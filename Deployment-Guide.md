@@ -224,7 +224,7 @@ Continuing from the Azure AD app registration page where we ended Step 3.
    - Prepare link - https://login.microsoftonline.com/common/adminconsent?client_id=%appId%. Replace the `%appId%` with the `Application (client) ID` of Microsoft Teams author bot app (from above).
    - Global Administrator can grant consent using the link above.
 
-## Step Five - Provision Public CDN
+## Step Five - Provision Public CDN (Skip this step if reply functionality is disabled)
 
 In order to upload and pick images from cloud storage, you need to deploy a public Content Delivery Network (CDN). Powershell and PnP.PowerShell are used for CDN deployment. Before running the script that will deploy the public CDN on your tenant, make sure that powershell and the PnP.PowerShell package are installed on your machine. You can install the PnP.PowerShell package by running the following command in the powershell console:
 
