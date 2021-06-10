@@ -232,8 +232,10 @@ In order to upload and pick images from cloud storage, you need to deploy a publ
 
 Before running the script, you need to fill in the required variables. To do this, open the `publicCDNParameters.json` file in the `Deployment` folder. Fill next variables:
 
-* `adminLogin` - Tenant administrator login.
-* `password` - Tenant administrator login password.
+* `msAdminLogin` - Tenant administrator login.
+* `msAdminPassword` - Tenant administrator login password.
+* `azureAccountLogin` - Azure account login where the resources are located.
+* `azureAccountPassword` - Azure account password where the resources are located.
 * `tenantAdminUrl` - Tenant admin absolute url (https://[contoso]-admin.sharepoint.com).
 * `publicCDNSiteUrl` - The absolute URL of the site that contains / will contain the organization's asset libraries. If you already have your organization's asset libraries, provide the absolute URL of the site where they are located.
 * `publicCDNSiteTitle` - The title of the site that will contain the organization's asset libraries.
