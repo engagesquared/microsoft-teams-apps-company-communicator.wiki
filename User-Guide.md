@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Installation
 ## Authors app
 To install the Authors app use `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](./Deployment-Guide).
@@ -44,6 +46,10 @@ d. Send as a 1:1 chat message to a specific M365 group, Distribution group or Se
 5. Click the Save as draft button
 
 ![New message.gif](./.attachments/New%20message-97b706b2-8dfe-4f35-ab6d-8956de402562.gif)
+
+## How to upload an image to your message
+
+_To upload an image using the Communicator app, you must be logged in to teams using the [web client](https://teams.office.com). Support for the desktop Teams client is coming in a later release._
 
 ## How to add rich text and links to a message
 
@@ -99,6 +105,15 @@ You can add styling and links to your message using [Markdown Syntax](https://ww
 4. Click the Export detailed results button
 
 ![Download results.gif](./.attachments/Download%20results-a6d43dc9-8804-484e-ba82-fac081fca676.gif)
+
+## How to export message replies
+1. Open the CC Channel Tab
+2. Click the menu icon (three dots) next to the sent message you want to export the replies for
+3. Click Export message replies
+
+_Note: The option to export message replies will only display for messages that have been replied to. You can see the number of replies next to the info symbol_
+
+![image.png](/.attachments/image-05b35f8a-dcb3-42a1-8867-c8c30bd3e5dc.png)
 
 ## How to edit a sent message
 1. Open the CC Channel Tab
