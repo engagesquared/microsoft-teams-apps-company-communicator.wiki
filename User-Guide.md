@@ -71,6 +71,16 @@ You can add styling and links to your message using [Markdown Syntax](https://ww
 
 ![Rich Text.gif](./.attachments/Rich%20Text-b4388dbf-30bb-4596-9df7-41de72ca21de.gif)
 
+## How to flag a message as important
+1. Open the CC Channel Tab
+2. Click the New message button
+3. Provide a message title (required to send a message). You can optionally add an image, message summary, message author, and button.
+4. Enable **Mark as **important****
+
+This will add an importance indicator to your message card.
+
+![image.png](/.attachments/image-86d83fa5-ca02-489b-a8e8-d0be5e9b20c5.png)
+
 ## How to publish a draft message
 1. Open the CC Channel Tab
 2. Click the menu icon (three dots) next to the draft message you want to send
