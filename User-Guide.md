@@ -58,7 +58,7 @@ _To upload an image using the Communicator app, you must be logged in to teams u
 4. Click the arrow next to the Select button to open the dropdown menu
 5. Click Upload to open the Image Upload window
 
-![image.png](/.attachments/image-bbf49710-ff2c-492d-b143-860f060878a2.png)
+![image.png](./.attachments/image-bbf49710-ff2c-492d-b143-860f060878a2.png)
 
 6. Upload an image file from your device. If you want to select an image stored on OneDrive or a Sharepoint Document Library, make sure you have those files synced to your device.
 _Supported file types include .jpg, .png and .gif. The maximum filesize is 10mb._
@@ -79,7 +79,7 @@ You can add styling and links to your message using [Markdown Syntax](https://ww
 
 This will add an importance indicator to your message card.
 
-![image.png](/.attachments/image-86d83fa5-ca02-489b-a8e8-d0be5e9b20c5.png)
+![image.png](./.attachments/image-86d83fa5-ca02-489b-a8e8-d0be5e9b20c5.png)
 
 ## How to publish a draft message
 1. Open the CC Channel Tab
@@ -137,7 +137,7 @@ This will add an importance indicator to your message card.
 
 _Note: The option to export message replies will only display for messages that have been replied to. You can see the number of replies next to the info symbol_
 
-![image.png](/.attachments/image-05b35f8a-dcb3-42a1-8867-c8c30bd3e5dc.png)
+![image.png](./.attachments/image-05b35f8a-dcb3-42a1-8867-c8c30bd3e5dc.png)
 
 ## How to edit a sent message
 1. Open the CC Channel Tab
