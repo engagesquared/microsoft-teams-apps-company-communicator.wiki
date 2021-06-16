@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Installation
 ## Authors app
 To install the Authors app use `company-communicator-authors.zip` package created in the fifth step in the [Deployment Guide](./Deployment-Guide).
@@ -45,11 +47,39 @@ d. Send as a 1:1 chat message to a specific M365 group, Distribution group or Se
 
 ![New message.gif](./.attachments/New%20message-97b706b2-8dfe-4f35-ab6d-8956de402562.gif)
 
+## How to upload an image to your message
+
+_To upload an image using the Communicator app, you must be logged in to teams using the [web client](https://teams.office.com). Support for the desktop Teams client is coming in a later release._
+
+1. Open the [Teams web client](https://teams.office.com) and log in
+1. Open the CC Channel Tab
+2. Click the New message button
+3. Provide a message title (required to send a message).
+4. Click the arrow next to the Select button to open the dropdown menu
+5. Click Upload to open the Image Upload window
+
+![image.png](/.attachments/image-bbf49710-ff2c-492d-b143-860f060878a2.png)
+
+6. Upload an image file from your device. If you want to select an image stored on OneDrive or a Sharepoint Document Library, make sure you have those files synced to your device.
+_Supported file types include .jpg, .png and .gif. The maximum filesize is 10mb._
+7. After a few seconds, the image will upload and the image URL will be pasted into the Image URL field.
+8. If you have already previously uploaded an image, you can browse all uploaded image by clicking Select and choosing an image from the library.
+
 ## How to add rich text and links to a message
 
 You can add styling and links to your message using [Markdown Syntax](https://www.markdownguide.org/basic-syntax/) in the _Summary_ field.
 
 ![Rich Text.gif](./.attachments/Rich%20Text-b4388dbf-30bb-4596-9df7-41de72ca21de.gif)
+
+## How to flag a message as important
+1. Open the CC Channel Tab
+2. Click the New message button
+3. Provide a message title (required to send a message). You can optionally add an image, message summary, message author, and button.
+4. Enable **Mark as **important****
+
+This will add an importance indicator to your message card.
+
+![image.png](/.attachments/image-86d83fa5-ca02-489b-a8e8-d0be5e9b20c5.png)
 
 ## How to publish a draft message
 1. Open the CC Channel Tab
@@ -99,6 +129,15 @@ You can add styling and links to your message using [Markdown Syntax](https://ww
 4. Click the Export detailed results button
 
 ![Download results.gif](./.attachments/Download%20results-a6d43dc9-8804-484e-ba82-fac081fca676.gif)
+
+## How to export message replies
+1. Open the CC Channel Tab
+2. Click the menu icon (three dots) next to the sent message you want to export the replies for
+3. Click Export message replies
+
+_Note: The option to export message replies will only display for messages that have been replied to. You can see the number of replies next to the info symbol_
+
+![image.png](/.attachments/image-05b35f8a-dcb3-42a1-8867-c8c30bd3e5dc.png)
 
 ## How to edit a sent message
 1. Open the CC Channel Tab
