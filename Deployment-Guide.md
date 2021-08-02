@@ -71,7 +71,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 ## Step Two - Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fengagesquared%2Fmicrosoft-teams-apps-company-communicator%2FWestpacVersion%2FDeployment%2Fazuredeploy.json)
+   [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fengagesquared%2Fmicrosoft-teams-apps-company-communicator%2Ffeature-public-cdn%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
