@@ -5,7 +5,6 @@
         - [Deploy to Azure subscription](#step-two---deploy-to-your-azure-subscription)
         - [Set-up Authentication](#step-three---set-up-authentication)
         - [Add Permissions to your app](#step-four---add-permissions-to-your-app)
-        - [Provision Public CDN](#step-five---provision-public-cdn)
         - [Create the Teams app packages](#step-six---create-the-teams-app-packages)
         - [Install the apps in Microsoft Teams](#step-seven---install-the-apps-in-microsoft-teams)
 - - -
@@ -72,7 +71,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
 ## Step Two - Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fengagesquared%2Fmicrosoft-teams-apps-company-communicator%2FWestpacVersion%2FDeployment%2Fazuredeploy.json)
+   [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fengagesquared%2Fmicrosoft-teams-apps-company-communicator%2Ffeature-public-cdn%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
@@ -105,6 +104,7 @@ Register two Azure AD application in your tenant's directory: one for author bot
     7. **User App ExternalId [Optional]**: Default value is `148a66bb-e83d-425a-927d-09f4299a9274`. This **MUST** be the same `id` that is in the Teams app manifest for the user app.
     8. **DefaultCulture [Optional]**: By default the application uses `en-US` locale. You can choose the locale from the list, if you wish to use the app in different locale.Also, you may add/update the resources for other locales and update this configuration if desired.
     9. **SupportedCultures [Optional]**: This is the list of locales that application supports currently.You may add/update the resources for other locales and update this configuration if desired.
+   10. **GitRepoURL**: Change default value to `https://github.com/engagesquared/microsoft-teams-apps-company-communicator.git`
 
     > **Note:** Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
@@ -224,28 +224,7 @@ Continuing from the Azure AD app registration page where we ended Step 3.
    - Prepare link - https://login.microsoftonline.com/common/adminconsent?client_id=%appId%. Replace the `%appId%` with the `Application (client) ID` of Microsoft Teams author bot app (from above).
    - Global Administrator can grant consent using the link above.
 
-## Step Five - Provision Public CDN (Skip this step if reply functionality is disabled)
-
-In order to upload and pick images from cloud storage, you need to deploy a public Content Delivery Network (CDN). Powershell and PnP.PowerShell are used for CDN deployment. Before running the script that will deploy the public CDN on your tenant, make sure that powershell and the PnP.PowerShell package are installed on your machine. You can install the PnP.PowerShell package by running the following command in the powershell console:
-
-`Install-Module -Name PnP.PowerShell`
-
-Before running the script, you need to fill in the required variables. To do this, open the `publicCDNParameters.json` file in the `Deployment` folder. Fill next variables:
-
-* `msAdminLogin` - Tenant administrator login.
-* `msAdminPassword` - Tenant administrator login password.
-* `azureAccountLogin` - Azure account login where the resources are located.
-* `azureAccountPassword` - Azure account password where the resources are located.
-* `tenantAdminUrl` - Tenant admin absolute url (https://[contoso]-admin.sharepoint.com).
-* `publicCDNSiteUrl` - The absolute URL of the site that contains / will contain the organization's asset libraries. If you already have your organization's asset libraries, provide the absolute URL of the site where they are located.
-* `publicCDNSiteTitle` - The title of the site that will contain the organization's asset libraries.
-* `orgAssetsLibraryTitle` - The name of organization's asset library.
-* `resourceGroupName` - The name of azure resource group.
-* `appServiceName` - The name of azure app service.
-
-After that run `publicCDN.ps1` script in the `Deployment` folder.
-
-## Step Six - Create the Teams app packages
+## Step Five - Create the Teams app packages
 
 Company communicator app comes with 2 applications – Author, User. The Author application is intended for employees who create and send messages in the organization, and the User application is intended for employees who receive the messages.
 
@@ -282,7 +261,7 @@ Create two Teams app packages: one to be installed to an Authors team and other 
 
 Repeat the steps above but with the file `Manifest\manifest_users.json` and use `%userBotId%` for `<<botId>>` placeholder. Note: you will not need to change anything for the configurationUrl or webApplicationInfo section because the recipients app does not have the configurable tab. Name the resulting package `company-communicator-users.zip`, so you know that this is the app for the recipients.
 
-## Step Seven - Install the apps in Microsoft Teams
+## Step Six - Install the apps in Microsoft Teams
 
 1. Install the authors app (the `company-communicator-authors.zip` package) to your team of message authors.
     * Note that even if non-authors install the app, the UPN list in the app configuration will prevent them from accessing the message authoring experience. Only the users in the sender UPN list will be able to compose and send messages. 
